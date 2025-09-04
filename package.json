@@ -1,0 +1,21 @@
+{
+    "name": "loyalty-service",
+    "version": "1.0.0",
+    "description": "Customer Loyalty Service",
+    "main": "dist/server.js",
+    "scripts": {
+        "start": "ts-node src/server.ts",
+        "build": "tsc"
+    },
+    "devDependencies": {
+        "@types/node": "^22.15.24",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3"
+    },
+    "dependencies": {
+        "-": "^0.0.1",
+        "@types/express": "^5.0.3",
+        "express": "^4.21.2",
+        "save": "^2.9.0"
+    }
+}
