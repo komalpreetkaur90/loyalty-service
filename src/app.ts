@@ -16,6 +16,7 @@ interface Customer {
     lastStatusChange?: string;
 }
 
+
 const customers: Customer[] = [
     {
         id: 1,
